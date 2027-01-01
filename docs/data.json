@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-31 22:56 UTC",
+  "updated": "2027-01-01 04:35 UTC",
   "spartan_team_ids_rs": [
-    "294811",
-    "294868"
+    "294868",
+    "294811"
   ],
   "spartan_team_ids_po": [
-    "350513",
-    "294868"
+    "294868",
+    "350513"
   ],
   "regular_season": {
     "games_processed": 678,

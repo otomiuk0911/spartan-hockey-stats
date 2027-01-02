@@ -1,15 +1,15 @@
 {
-  "updated": "2027-01-02 03:59 UTC",
+  "updated": "2027-01-02 12:47 UTC",
   "spartan_team_ids_rs": [
     "294811",
     "294868"
   ],
   "spartan_team_ids_po": [
-    "350513",
-    "294868"
+    "294868",
+    "350513"
   ],
   "regular_season": {
-    "games_processed": 678,
+    "games_processed": 683,
     "spartan_leaders_14": [
       {
         "name": "Sam Potvin",
@@ -6724,6 +6724,18 @@
         "gp": 5
       },
       {
+        "name": "Tanner Hanson",
+        "player_id": "5060968",
+        "team": "Wolverines Hockey Academy",
+        "team_id": "402293",
+        "jersey": "50",
+        "g": 3,
+        "a": 4,
+        "pts": 7,
+        "pim": 4,
+        "gp": 2
+      },
+      {
         "name": "Jacob Dalton",
         "player_id": "",
         "team": "Capital City Knights",
@@ -7705,6 +7717,30 @@
         "a": 1,
         "pts": 5,
         "pim": 4,
+        "gp": 3
+      },
+      {
+        "name": "Blayden Olynyk",
+        "player_id": "5061955",
+        "team": "Riggers Hockey Academy",
+        "team_id": "402290",
+        "jersey": "11",
+        "g": 4,
+        "a": 1,
+        "pts": 5,
+        "pim": 6,
+        "gp": 3
+      },
+      {
+        "name": "Cooper Splawinski",
+        "player_id": "5060456",
+        "team": "Capital City Knights",
+        "team_id": "402288",
+        "jersey": "20",
+        "g": 4,
+        "a": 1,
+        "pts": 5,
+        "pim": 13,
         "gp": 2
       },
       {
@@ -7982,6 +8018,18 @@
         "pts": 5,
         "pim": 6,
         "gp": 8
+      },
+      {
+        "name": "Ayden Ouellette",
+        "player_id": "5061019",
+        "team": "North Stars Academy Wild",
+        "team_id": "402289",
+        "jersey": "8",
+        "g": 2,
+        "a": 3,
+        "pts": 5,
+        "pim": 2,
+        "gp": 1
       },
       {
         "name": "Kelyn Schaufele",
@@ -8548,6 +8596,42 @@
         "gp": 1
       },
       {
+        "name": "Abel Houle",
+        "player_id": "5060953",
+        "team": "Wolverines Hockey Academy",
+        "team_id": "402293",
+        "jersey": "8",
+        "g": 2,
+        "a": 2,
+        "pts": 4,
+        "pim": 8,
+        "gp": 2
+      },
+      {
+        "name": "Kade Delowski",
+        "player_id": "5060987",
+        "team": "Wolverines Hockey Academy",
+        "team_id": "402293",
+        "jersey": "19",
+        "g": 2,
+        "a": 2,
+        "pts": 4,
+        "pim": 2,
+        "gp": 2
+      },
+      {
+        "name": "Finley Mcleay",
+        "player_id": "5060533",
+        "team": "Stars Hockey Academy",
+        "team_id": "402278",
+        "jersey": "34",
+        "g": 2,
+        "a": 2,
+        "pts": 4,
+        "pim": 0,
+        "gp": 1
+      },
+      {
         "name": "Anakin Tays",
         "player_id": "4049282",
         "team": "Bow Valley Stars",
@@ -8848,6 +8932,18 @@
         "gp": 2
       },
       {
+        "name": "Levi Geiger",
+        "player_id": "5062206",
+        "team": "Capital City Knights",
+        "team_id": "402288",
+        "jersey": "10",
+        "g": 1,
+        "a": 3,
+        "pts": 4,
+        "pim": 4,
+        "gp": 2
+      },
+      {
         "name": "Nixon Speager",
         "player_id": "4042376",
         "team": "North Stars Hockey Academy",
@@ -9096,8 +9192,8 @@
         "g": 0,
         "a": 4,
         "pts": 4,
-        "pim": 0,
-        "gp": 2
+        "pim": 2,
+        "gp": 3
       },
       {
         "name": "Leo Petite",
@@ -9145,7 +9241,7 @@
         "a": 0,
         "pts": 3,
         "pim": 0,
-        "gp": 2
+        "gp": 3
       },
       {
         "name": "Reid Morash",
@@ -9352,16 +9448,16 @@
         "gp": 1
       },
       {
-        "name": "Tanner Hanson",
-        "player_id": "5060968",
-        "team": "Wolverines Hockey Academy",
-        "team_id": "402293",
-        "jersey": "50",
+        "name": "Lincoln Laschowski",
+        "player_id": "5062555",
+        "team": "Riggers Hockey Academy",
+        "team_id": "402290",
+        "jersey": "3",
         "g": 2,
         "a": 1,
         "pts": 3,
-        "pim": 0,
-        "gp": 1
+        "pim": 6,
+        "gp": 3
       },
       {
         "name": "Dexton Switzer",
@@ -9676,16 +9772,16 @@
         "gp": 1
       },
       {
-        "name": "Abel Houle",
-        "player_id": "5060953",
+        "name": "Jedrek Tokarczyk",
+        "player_id": "5061872",
         "team": "Wolverines Hockey Academy",
         "team_id": "402293",
-        "jersey": "8",
+        "jersey": "89",
         "g": 1,
         "a": 2,
         "pts": 3,
-        "pim": 2,
-        "gp": 1
+        "pim": 0,
+        "gp": 2
       },
       {
         "name": "Dominic Ricciardi",
@@ -9693,6 +9789,18 @@
         "team": "Spartan Hockey Academy 15M",
         "team_id": "",
         "jersey": "15",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 2,
+        "gp": 1
+      },
+      {
+        "name": "Jayce Wildman",
+        "player_id": "5061929",
+        "team": "Caps Hockey Club",
+        "team_id": "402287",
+        "jersey": "3",
         "g": 1,
         "a": 2,
         "pts": 3,
@@ -9940,6 +10048,30 @@
         "gp": 1
       },
       {
+        "name": "Ian Contant",
+        "player_id": "5062486",
+        "team": "Riggers Hockey Academy",
+        "team_id": "402290",
+        "jersey": "93",
+        "g": 0,
+        "a": 3,
+        "pts": 3,
+        "pim": 0,
+        "gp": 3
+      },
+      {
+        "name": "Hunter Hewins",
+        "player_id": "5062434",
+        "team": "Riggers Hockey Academy",
+        "team_id": "402290",
+        "jersey": "14",
+        "g": 0,
+        "a": 3,
+        "pts": 3,
+        "pim": 0,
+        "gp": 3
+      },
+      {
         "name": "Sam Davey",
         "player_id": "",
         "team": "Riggers Hockey Academy",
@@ -10113,6 +10245,78 @@
         "team": "Riggers Hockey Academy",
         "team_id": "402309",
         "jersey": "15",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Gregory Skelton",
+        "player_id": "5062291",
+        "team": "Stars Hockey Academy",
+        "team_id": "402278",
+        "jersey": "15",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Kash Kshyk",
+        "player_id": "5062093",
+        "team": "Riggers Hockey Academy",
+        "team_id": "402290",
+        "jersey": "17",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 4,
+        "gp": 3
+      },
+      {
+        "name": "Nixon Flintoff",
+        "player_id": "5060573",
+        "team": "North Stars Academy Wild",
+        "team_id": "402289",
+        "jersey": "11",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Homer Doucet",
+        "player_id": "5082997",
+        "team": "Caps Hockey Club",
+        "team_id": "402287",
+        "jersey": "88",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 2,
+        "gp": 1
+      },
+      {
+        "name": "Sam Matthews",
+        "player_id": "",
+        "team": "Caps Hockey Club",
+        "team_id": "",
+        "jersey": "82",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 2,
+        "gp": 1
+      },
+      {
+        "name": "Axel Lindberg",
+        "player_id": "5061736",
+        "team": "Caps Hockey Club",
+        "team_id": "402287",
+        "jersey": "23",
         "g": 2,
         "a": 0,
         "pts": 2,
@@ -10684,6 +10888,18 @@
         "gp": 2
       },
       {
+        "name": "Ashton Lee",
+        "player_id": "5123013",
+        "team": "HC Calgary Bandits",
+        "team_id": "402285",
+        "jersey": "87",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 4,
+        "gp": 3
+      },
+      {
         "name": "Brody Gach",
         "player_id": "5062183",
         "team": "Bow Valley Jr. Bigfoot",
@@ -10804,15 +11020,87 @@
         "gp": 1
       },
       {
-        "name": "Kade Delowski",
-        "player_id": "5060987",
+        "name": "Wyatt Beacham",
+        "player_id": "5062030",
         "team": "Wolverines Hockey Academy",
         "team_id": "402293",
-        "jersey": "19",
+        "jersey": "10",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 2,
+        "gp": 2
+      },
+      {
+        "name": "Parees Bhetwal",
+        "player_id": "5061531",
+        "team": "Stars Hockey Academy",
+        "team_id": "402278",
+        "jersey": "7",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 4,
+        "gp": 1
+      },
+      {
+        "name": "Colton Chalmers",
+        "player_id": "5060532",
+        "team": "Stars Hockey Academy",
+        "team_id": "402278",
+        "jersey": "23",
         "g": 1,
         "a": 1,
         "pts": 2,
         "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Axten van Nieuwkerk",
+        "player_id": "5061542",
+        "team": "North Stars Academy Wild",
+        "team_id": "402289",
+        "jersey": "29",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Temple Dudman",
+        "player_id": "5060858",
+        "team": "North Stars Academy Wild",
+        "team_id": "402289",
+        "jersey": "14",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Shaughnessa Regan",
+        "player_id": "5060642",
+        "team": "Caps Hockey Club",
+        "team_id": "402287",
+        "jersey": "92",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Rilynn Czuy",
+        "player_id": "5061907",
+        "team": "Caps Hockey Club",
+        "team_id": "402287",
+        "jersey": "14",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 4,
         "gp": 1
       },
       {
@@ -11172,8 +11460,8 @@
         "g": 0,
         "a": 2,
         "pts": 2,
-        "pim": 4,
-        "gp": 2
+        "pim": 6,
+        "gp": 3
       },
       {
         "name": "Theodore Lau",
@@ -11184,8 +11472,8 @@
         "g": 0,
         "a": 2,
         "pts": 2,
-        "pim": 0,
-        "gp": 2
+        "pim": 2,
+        "gp": 3
       },
       {
         "name": "Jase Crashley",
@@ -11241,6 +11529,90 @@
         "team": "South Sask Academy",
         "team_id": "402291",
         "jersey": "2",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Nolan Olson",
+        "player_id": "5155008",
+        "team": "Wolverines Hockey Academy",
+        "team_id": "402293",
+        "jersey": "25",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0,
+        "gp": 2
+      },
+      {
+        "name": "Kheriyae Christian",
+        "player_id": "5061335",
+        "team": "Wolverines Hockey Academy",
+        "team_id": "402293",
+        "jersey": "14",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 6,
+        "gp": 2
+      },
+      {
+        "name": "Kade Herchuk",
+        "player_id": "5062676",
+        "team": "Stars Hockey Academy",
+        "team_id": "402278",
+        "jersey": "88",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Nathan Manning",
+        "player_id": "5061660",
+        "team": "Capital City Knights",
+        "team_id": "402288",
+        "jersey": "2",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0,
+        "gp": 2
+      },
+      {
+        "name": "Julian Eberhardt",
+        "player_id": "5061842",
+        "team": "Capital City Knights",
+        "team_id": "402288",
+        "jersey": "12",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 2,
+        "gp": 2
+      },
+      {
+        "name": "Carter Moore",
+        "player_id": "5060882",
+        "team": "Caps Hockey Club",
+        "team_id": "402287",
+        "jersey": "86",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Jack Chatterley",
+        "player_id": "5061465",
+        "team": "Caps Hockey Club",
+        "team_id": "402287",
+        "jersey": "11",
         "g": 0,
         "a": 2,
         "pts": 2,
@@ -11868,8 +12240,8 @@
         "g": 1,
         "a": 0,
         "pts": 1,
-        "pim": 8,
-        "gp": 2
+        "pim": 10,
+        "gp": 3
       },
       {
         "name": "Luke Melnyk",
@@ -12084,8 +12456,8 @@
         "g": 1,
         "a": 0,
         "pts": 1,
-        "pim": 0,
-        "gp": 1
+        "pim": 2,
+        "gp": 2
       },
       {
         "name": "Tyrone jr Thorpe",
@@ -12097,7 +12469,7 @@
         "a": 0,
         "pts": 1,
         "pim": 0,
-        "gp": 1
+        "gp": 2
       },
       {
         "name": "Knox Jeffrey-Sauder",
@@ -12108,8 +12480,8 @@
         "g": 1,
         "a": 0,
         "pts": 1,
-        "pim": 0,
-        "gp": 1
+        "pim": 2,
+        "gp": 2
       },
       {
         "name": "Arold Sonna Douanla",
@@ -12129,6 +12501,138 @@
         "team": "Spartan Hockey Academy 15M",
         "team_id": "",
         "jersey": "16",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2,
+        "gp": 1
+      },
+      {
+        "name": "Dax Du Bois",
+        "player_id": "5068601",
+        "team": "Stars Hockey Academy",
+        "team_id": "402278",
+        "jersey": "12",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2,
+        "gp": 1
+      },
+      {
+        "name": "Zachariah Martell-Akers",
+        "player_id": "5061220",
+        "team": "Riggers Hockey Academy",
+        "team_id": "402290",
+        "jersey": "92",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 4,
+        "gp": 3
+      },
+      {
+        "name": "Lee'iyah Okeymaw",
+        "player_id": "5061946",
+        "team": "Riggers Hockey Academy",
+        "team_id": "402290",
+        "jersey": "9",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 4,
+        "gp": 3
+      },
+      {
+        "name": "Jack Colban",
+        "player_id": "5062432",
+        "team": "Riggers Hockey Academy",
+        "team_id": "402290",
+        "jersey": "23",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 14,
+        "gp": 3
+      },
+      {
+        "name": "Grady Schwab",
+        "player_id": "5061867",
+        "team": "North Stars Academy Wild",
+        "team_id": "402289",
+        "jersey": "6",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2,
+        "gp": 1
+      },
+      {
+        "name": "Carter Gerstel",
+        "player_id": "5062623",
+        "team": "Capital City Knights",
+        "team_id": "402288",
+        "jersey": "6",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0,
+        "gp": 2
+      },
+      {
+        "name": "Sam LaBossiere",
+        "player_id": "5061701",
+        "team": "Capital City Knights",
+        "team_id": "402288",
+        "jersey": "21",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2,
+        "gp": 2
+      },
+      {
+        "name": "Knox Bruno-Courtepatte",
+        "player_id": "5082998",
+        "team": "Caps Hockey Club",
+        "team_id": "402287",
+        "jersey": "96",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Hudson Todyruik",
+        "player_id": "5062512",
+        "team": "Caps Hockey Club",
+        "team_id": "402287",
+        "jersey": "71",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 4,
+        "gp": 1
+      },
+      {
+        "name": "Kirik Dixon",
+        "player_id": "5061107",
+        "team": "Caps Hockey Club",
+        "team_id": "402287",
+        "jersey": "48",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Van Waldenberger",
+        "player_id": "",
+        "team": "Wolverines Hockey Academy",
+        "team_id": "",
+        "jersey": "2",
         "g": 1,
         "a": 0,
         "pts": 1,
@@ -13024,18 +13528,6 @@
         "gp": 1
       },
       {
-        "name": "Ashton Lee",
-        "player_id": "5123013",
-        "team": "HC Calgary Bandits",
-        "team_id": "402285",
-        "jersey": "87",
-        "g": 0,
-        "a": 1,
-        "pts": 1,
-        "pim": 2,
-        "gp": 2
-      },
-      {
         "name": "Traigh Brady",
         "player_id": "5061796",
         "team": "HC Calgary Bandits",
@@ -13045,7 +13537,7 @@
         "a": 1,
         "pts": 1,
         "pim": 0,
-        "gp": 2
+        "gp": 3
       },
       {
         "name": "Max Olsen",
@@ -13057,7 +13549,7 @@
         "a": 1,
         "pts": 1,
         "pim": 0,
-        "gp": 2
+        "gp": 3
       },
       {
         "name": "Carter Mangan",
@@ -13300,40 +13792,16 @@
         "gp": 1
       },
       {
-        "name": "Jedrek Tokarczyk",
-        "player_id": "5061872",
+        "name": "Patrik Garcia-Ondrisik",
+        "player_id": "5060692",
         "team": "Wolverines Hockey Academy",
         "team_id": "402293",
-        "jersey": "89",
+        "jersey": "34",
         "g": 0,
         "a": 1,
         "pts": 1,
-        "pim": 0,
-        "gp": 1
-      },
-      {
-        "name": "Nolan Olson",
-        "player_id": "5155008",
-        "team": "Wolverines Hockey Academy",
-        "team_id": "402293",
-        "jersey": "25",
-        "g": 0,
-        "a": 1,
-        "pts": 1,
-        "pim": 0,
-        "gp": 1
-      },
-      {
-        "name": "Kheriyae Christian",
-        "player_id": "5061335",
-        "team": "Wolverines Hockey Academy",
-        "team_id": "402293",
-        "jersey": "14",
-        "g": 0,
-        "a": 1,
-        "pts": 1,
-        "pim": 4,
-        "gp": 1
+        "pim": 10,
+        "gp": 2
       },
       {
         "name": "Beau Porter",
@@ -13382,6 +13850,186 @@
         "pts": 1,
         "pim": 2,
         "gp": 1
+      },
+      {
+        "name": "Layne Berry",
+        "player_id": "5089110",
+        "team": "Stars Hockey Academy",
+        "team_id": "402278",
+        "jersey": "81",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Madden Molloy",
+        "player_id": "5062274",
+        "team": "Stars Hockey Academy",
+        "team_id": "402278",
+        "jersey": "28",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Arie Vdovine",
+        "player_id": "5081768",
+        "team": "Stars Hockey Academy",
+        "team_id": "402278",
+        "jersey": "17",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Jasper White",
+        "player_id": "5083819",
+        "team": "Stars Hockey Academy",
+        "team_id": "402278",
+        "jersey": "13",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2,
+        "gp": 1
+      },
+      {
+        "name": "Charlie Sims",
+        "player_id": "5061641",
+        "team": "Riggers Hockey Academy",
+        "team_id": "402290",
+        "jersey": "20",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0,
+        "gp": 3
+      },
+      {
+        "name": "Logan Walker",
+        "player_id": "5061655",
+        "team": "Riggers Hockey Academy",
+        "team_id": "402290",
+        "jersey": "19",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0,
+        "gp": 3
+      },
+      {
+        "name": "Beckett McNabb",
+        "player_id": "5062517",
+        "team": "North Stars Academy Wild",
+        "team_id": "402289",
+        "jersey": "55",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Kaelum Glasier",
+        "player_id": "5060860",
+        "team": "North Stars Academy Wild",
+        "team_id": "402289",
+        "jersey": "5",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Hudson OpdenDries",
+        "player_id": "5165325",
+        "team": "North Stars Academy Wild",
+        "team_id": "402289",
+        "jersey": "18",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Gage Stephanson",
+        "player_id": "5061230",
+        "team": "North Stars Academy Wild",
+        "team_id": "402289",
+        "jersey": "16",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 4,
+        "gp": 1
+      },
+      {
+        "name": "Crue Shoemaker",
+        "player_id": "5062628",
+        "team": "Capital City Knights",
+        "team_id": "402288",
+        "jersey": "94",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0,
+        "gp": 2
+      },
+      {
+        "name": "Braxden Braconnier",
+        "player_id": "5061670",
+        "team": "Capital City Knights",
+        "team_id": "402288",
+        "jersey": "7",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0,
+        "gp": 2
+      },
+      {
+        "name": "Caiden Davison",
+        "player_id": "5062794",
+        "team": "Capital City Knights",
+        "team_id": "402288",
+        "jersey": "14",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0,
+        "gp": 2
+      },
+      {
+        "name": "Nova Dudas",
+        "player_id": "5062014",
+        "team": "Caps Hockey Club",
+        "team_id": "402287",
+        "jersey": "7",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 4,
+        "gp": 1
+      },
+      {
+        "name": "Barry Stewart",
+        "player_id": "5060661",
+        "team": "Riggers Hockey Academy",
+        "team_id": "402290",
+        "jersey": "33",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0,
+        "gp": 2
       },
       {
         "name": "Maxwell Ylagan",
@@ -16297,7 +16945,7 @@
         "a": 0,
         "pts": 0,
         "pim": 0,
-        "gp": 2
+        "gp": 3
       },
       {
         "name": "Alfie McQuade",
@@ -16309,7 +16957,7 @@
         "a": 0,
         "pts": 0,
         "pim": 0,
-        "gp": 2
+        "gp": 3
       },
       {
         "name": "Oakley Hansen",
@@ -16320,8 +16968,8 @@
         "g": 0,
         "a": 0,
         "pts": 0,
-        "pim": 2,
-        "gp": 2
+        "pim": 4,
+        "gp": 3
       },
       {
         "name": "Brennan Begley",
@@ -16333,7 +16981,7 @@
         "a": 0,
         "pts": 0,
         "pim": 0,
-        "gp": 2
+        "gp": 3
       },
       {
         "name": "Augustino Dumelie",
@@ -17016,8 +17664,8 @@
         "g": 0,
         "a": 0,
         "pts": 0,
-        "pim": 0,
-        "gp": 1
+        "pim": 2,
+        "gp": 2
       },
       {
         "name": "Lucas Dharamsi",
@@ -17029,7 +17677,7 @@
         "a": 0,
         "pts": 0,
         "pim": 0,
-        "gp": 1
+        "gp": 2
       },
       {
         "name": "Torsten Zerbin",
@@ -17137,7 +17785,7 @@
         "a": 0,
         "pts": 0,
         "pim": 0,
-        "gp": 1
+        "gp": 2
       },
       {
         "name": "Oaklen Mathieu-Anderson",
@@ -17161,19 +17809,7 @@
         "a": 0,
         "pts": 0,
         "pim": 2,
-        "gp": 1
-      },
-      {
-        "name": "Patrik Garcia-Ondrisik",
-        "player_id": "5060692",
-        "team": "Wolverines Hockey Academy",
-        "team_id": "402293",
-        "jersey": "34",
-        "g": 0,
-        "a": 0,
-        "pts": 0,
-        "pim": 8,
-        "gp": 1
+        "gp": 2
       },
       {
         "name": "Skyler Barraclough",
@@ -17185,19 +17821,7 @@
         "a": 0,
         "pts": 0,
         "pim": 0,
-        "gp": 1
-      },
-      {
-        "name": "Wyatt Beacham",
-        "player_id": "5062030",
-        "team": "Wolverines Hockey Academy",
-        "team_id": "402293",
-        "jersey": "10",
-        "g": 0,
-        "a": 0,
-        "pts": 0,
-        "pim": 0,
-        "gp": 1
+        "gp": 2
       },
       {
         "name": "Kalix Majerech",
@@ -17349,6 +17973,426 @@
         "team": "MOB Hockey",
         "team_id": "",
         "jersey": "10",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Erick McGhan",
+        "player_id": "5104996",
+        "team": "Stars Hockey Academy",
+        "team_id": "402278",
+        "jersey": "5",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Bailey Gravelle",
+        "player_id": "5060449",
+        "team": "Stars Hockey Academy",
+        "team_id": "402278",
+        "jersey": "29",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Hughe Wiart",
+        "player_id": "5062852",
+        "team": "Stars Hockey Academy",
+        "team_id": "402278",
+        "jersey": "27",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Beckham Wallis",
+        "player_id": "5061683",
+        "team": "Stars Hockey Academy",
+        "team_id": "402278",
+        "jersey": "10",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Lucas Damgaard",
+        "player_id": "5200150",
+        "team": "Stars Hockey Academy",
+        "team_id": "402278",
+        "jersey": "1",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Breitling Knox",
+        "player_id": "",
+        "team": "HC Calgary Bandits",
+        "team_id": "",
+        "jersey": "6",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Amelia Lydiard Wagner",
+        "player_id": "",
+        "team": "HC Calgary Bandits",
+        "team_id": "",
+        "jersey": "50",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Jaxen Cronkhite",
+        "player_id": "5061151",
+        "team": "Riggers Hockey Academy",
+        "team_id": "402290",
+        "jersey": "96",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 8,
+        "gp": 3
+      },
+      {
+        "name": "Roman Thiara",
+        "player_id": "5062827",
+        "team": "Riggers Hockey Academy",
+        "team_id": "402290",
+        "jersey": "43",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 10,
+        "gp": 3
+      },
+      {
+        "name": "Hunter Laschowski",
+        "player_id": "5061228",
+        "team": "Riggers Hockey Academy",
+        "team_id": "402290",
+        "jersey": "35",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 3
+      },
+      {
+        "name": "Hudson Zelenitsky",
+        "player_id": "5313891",
+        "team": "Riggers Hockey Academy",
+        "team_id": "402290",
+        "jersey": "27",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 3
+      },
+      {
+        "name": "Wyatt O\u2019Neill",
+        "player_id": "5104264",
+        "team": "Riggers Hockey Academy",
+        "team_id": "402290",
+        "jersey": "18",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Rory Klaassen",
+        "player_id": "5062456",
+        "team": "Riggers Hockey Academy",
+        "team_id": "402290",
+        "jersey": "16",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 3
+      },
+      {
+        "name": "Barrett Berard (Defence)",
+        "player_id": "5062540",
+        "team": "North Stars Academy Wild",
+        "team_id": "402289",
+        "jersey": "9",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Carter Jackson",
+        "player_id": "5060881",
+        "team": "North Stars Academy Wild",
+        "team_id": "402289",
+        "jersey": "79",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Nate Green",
+        "player_id": "5062112",
+        "team": "North Stars Academy Wild",
+        "team_id": "402289",
+        "jersey": "71",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Logan Miller",
+        "player_id": "5060791",
+        "team": "North Stars Academy Wild",
+        "team_id": "402289",
+        "jersey": "66",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 6,
+        "gp": 1
+      },
+      {
+        "name": "Finley Vandenberg",
+        "player_id": "5061537",
+        "team": "North Stars Academy Wild",
+        "team_id": "402289",
+        "jersey": "41",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Liam Pritchard",
+        "player_id": "5060857",
+        "team": "North Stars Academy Wild",
+        "team_id": "402289",
+        "jersey": "39",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Remy Wattie",
+        "player_id": "5062097",
+        "team": "North Stars Academy Wild",
+        "team_id": "402289",
+        "jersey": "17",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 6,
+        "gp": 1
+      },
+      {
+        "name": "Jacob Eagle",
+        "player_id": "5061106",
+        "team": "Capital City Knights",
+        "team_id": "402288",
+        "jersey": "98",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 4,
+        "gp": 2
+      },
+      {
+        "name": "Beckett Vigneau",
+        "player_id": "5061244",
+        "team": "Capital City Knights",
+        "team_id": "402288",
+        "jersey": "8",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2,
+        "gp": 2
+      },
+      {
+        "name": "Everett McVey",
+        "player_id": "5060868",
+        "team": "Capital City Knights",
+        "team_id": "402288",
+        "jersey": "77",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 6,
+        "gp": 2
+      },
+      {
+        "name": "Lukas Redfearn",
+        "player_id": "5061695",
+        "team": "Capital City Knights",
+        "team_id": "402288",
+        "jersey": "72",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 2
+      },
+      {
+        "name": "Mario Hanssen",
+        "player_id": "5062570",
+        "team": "Capital City Knights",
+        "team_id": "402288",
+        "jersey": "66",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 2
+      },
+      {
+        "name": "Daxtyn Rogers",
+        "player_id": "5060855",
+        "team": "Capital City Knights",
+        "team_id": "402288",
+        "jersey": "29",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 2
+      },
+      {
+        "name": "Noah Guittard",
+        "player_id": "5062174",
+        "team": "Capital City Knights",
+        "team_id": "402288",
+        "jersey": "16",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2,
+        "gp": 2
+      },
+      {
+        "name": "Nathan Neighbour",
+        "player_id": "5091207",
+        "team": "Capital City Knights",
+        "team_id": "402288",
+        "jersey": "1",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 2
+      },
+      {
+        "name": "Ryland Olson",
+        "player_id": "5062954",
+        "team": "Caps Hockey Club",
+        "team_id": "402287",
+        "jersey": "91",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Nelson Paziuk",
+        "player_id": "",
+        "team": "Caps Hockey Club",
+        "team_id": "",
+        "jersey": "67",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Jaxx Morin",
+        "player_id": "5082999",
+        "team": "Caps Hockey Club",
+        "team_id": "402287",
+        "jersey": "57",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 6,
+        "gp": 1
+      },
+      {
+        "name": "Ty MacPherson",
+        "player_id": "5094938",
+        "team": "Caps Hockey Club",
+        "team_id": "402287",
+        "jersey": "29",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Kale Hegedus",
+        "player_id": "5061488",
+        "team": "Caps Hockey Club",
+        "team_id": "402287",
+        "jersey": "13",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Brody Litton",
+        "player_id": "5062668",
+        "team": "Riggers Hockey Academy",
+        "team_id": "402290",
+        "jersey": "81",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0,
+        "gp": 1
+      },
+      {
+        "name": "Dylan Cannon",
+        "player_id": "",
+        "team": "Wolverines Hockey Academy",
+        "team_id": "",
+        "jersey": "92",
         "g": 0,
         "a": 0,
         "pts": 0,
@@ -17798,6 +18842,17 @@
         "pts": 4
       },
       {
+        "team": "Wolverines Hockey Academy",
+        "team_id": "402293",
+        "gp": 2,
+        "w": 2,
+        "l": 0,
+        "otl": 0,
+        "gf": 13,
+        "ga": 3,
+        "pts": 4
+      },
+      {
         "team": "South Sask Academy",
         "team_id": "402291",
         "gp": 1,
@@ -17809,14 +18864,25 @@
         "pts": 2
       },
       {
-        "team": "Wolverines Hockey Academy",
-        "team_id": "402293",
+        "team": "Caps Hockey Club",
+        "team_id": "402287",
+        "gp": 1,
+        "w": 1,
+        "l": 0,
+        "otl": 0,
+        "gf": 12,
+        "ga": 5,
+        "pts": 2
+      },
+      {
+        "team": "Stars Hockey Academy",
+        "team_id": "402278",
         "gp": 1,
         "w": 1,
         "l": 0,
         "otl": 0,
         "gf": 7,
-        "ga": 0,
+        "ga": 1,
         "pts": 2
       },
       {
@@ -17839,6 +18905,17 @@
         "otl": 0,
         "gf": 8,
         "ga": 4,
+        "pts": 2
+      },
+      {
+        "team": "North Stars Academy Wild",
+        "team_id": "402289",
+        "gp": 1,
+        "w": 1,
+        "l": 0,
+        "otl": 0,
+        "gf": 7,
+        "ga": 3,
         "pts": 2
       },
       {
@@ -17872,6 +18949,17 @@
         "otl": 0,
         "gf": 8,
         "ga": 6,
+        "pts": 2
+      },
+      {
+        "team": "Riggers Hockey Academy",
+        "team_id": "402290",
+        "gp": 3,
+        "w": 1,
+        "l": 2,
+        "otl": 0,
+        "gf": 11,
+        "ga": 15,
         "pts": 2
       },
       {
@@ -18084,14 +19172,25 @@
         "pts": 0
       },
       {
-        "team": "HC Calgary Bandits",
-        "team_id": "402285",
+        "team": "Capital City Knights",
+        "team_id": "402288",
         "gp": 2,
         "w": 0,
         "l": 2,
         "otl": 0,
-        "gf": 9,
-        "ga": 19,
+        "gf": 7,
+        "ga": 17,
+        "pts": 0
+      },
+      {
+        "team": "HC Calgary Bandits",
+        "team_id": "402285",
+        "gp": 3,
+        "w": 0,
+        "l": 3,
+        "otl": 0,
+        "gf": 10,
+        "ga": 26,
         "pts": 0
       }
     ],
@@ -24196,6 +25295,51 @@
         "home_score": 3,
         "away_score": 5,
         "game_url": "https://hockeysuperleague.ca/division/0/23371/game/view/2020948",
+        "division_id": "23371"
+      },
+      {
+        "date": "Sunday, December 20, 2026",
+        "home_team": "Stars Hockey Academy",
+        "away_team": "HC Calgary Bandits",
+        "home_score": 7,
+        "away_score": 1,
+        "game_url": "https://hockeysuperleague.ca/division/0/23371/game/view/2020974",
+        "division_id": "23371"
+      },
+      {
+        "date": "Sunday, December 20, 2026",
+        "home_team": "Riggers Hockey Academy",
+        "away_team": "North Stars Academy Wild",
+        "home_score": 3,
+        "away_score": 7,
+        "game_url": "https://hockeysuperleague.ca/division/0/23371/game/view/2020975",
+        "division_id": "23371"
+      },
+      {
+        "date": "Sunday, December 20, 2026",
+        "home_team": "Capital City Knights",
+        "away_team": "Caps Hockey Club",
+        "home_score": 5,
+        "away_score": 12,
+        "game_url": "https://hockeysuperleague.ca/division/0/23371/game/view/2020978",
+        "division_id": "23371"
+      },
+      {
+        "date": "Monday, December 21, 2026",
+        "home_team": "Riggers Hockey Academy",
+        "away_team": "Capital City Knights",
+        "home_score": 5,
+        "away_score": 2,
+        "game_url": "https://hockeysuperleague.ca/division/0/23371/game/view/2020980",
+        "division_id": "23371"
+      },
+      {
+        "date": "Tuesday, December 22, 2026",
+        "home_team": "Riggers Hockey Academy",
+        "away_team": "Wolverines Hockey Academy",
+        "home_score": 3,
+        "away_score": 6,
+        "game_url": "https://hockeysuperleague.ca/division/0/23371/game/view/2020981",
         "division_id": "23371"
       }
     ]
